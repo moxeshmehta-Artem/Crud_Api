@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "8e16",
+      "name": "Moxesh",
+      "email": "moxesh.mehta@artemhealthtech.com",
+      "age": 9
+    },
+    {
+      "id": "13ae",
+      "name": "Moxesh Mehta",
+      "email": "moxesh.mehta@artemhealthtech.com",
+      "age": 36
+    },
+    {
+      "id": "ee4f",
+      "name": "Jain",
+      "email": "moxesh.mehta@artemhealthtech.com",
+      "age": 12
+    }
+  ]
+}

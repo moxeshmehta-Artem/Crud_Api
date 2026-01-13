@@ -1,0 +1,32 @@
+<h1>API Services</h1>
+
+<form #userForm="ngForm" (ngSubmit)="isEditMode ? updateUser() : addUser(userForm.value)">
+
+  <input type="text" name="name" [(ngModel)]="selectedUser.name" placeholder="Enter name">
+  <br><br>
+
+  <input type="email" name="email" [(ngModel)]="selectedUser.email" placeholder="Enter email">
+  <br><br>
+
+  <input type="number" name="age" [(ngModel)]="selectedUser.age" placeholder="Enter age">
+  <br><br>
+
+  <button type="submit">
+    {{ isEditMode ? 'Update User' : 'Add User' }}
+  </button>
+
+</form>
+
+
+@for(user of users;track user)
+{
+  <ul>
+    <li>{{user.name}}</li>
+    <li>{{user.age}}</li>
+    <li>{{user.email}}</li>
+    <li><button (click)="deleteUser(user.id)">delete</button></li>
+    <li>
+      <button (click)="editUser(user)">Edit</button>
+    </li>
+  </ul>
+}
